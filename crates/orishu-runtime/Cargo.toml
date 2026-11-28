@@ -20,7 +20,7 @@ wasmtime = { version = "=48.0.6", default-features = false, features = ["std", "
 [dev-dependencies]
 criterion = { workspace = true }
 wat = "=1.261.0"
-wit-component = "=0.254.2"
+wit-component = "=0.263.0"
 
 [[bench]]
 name = "runtime"
