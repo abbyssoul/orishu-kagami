@@ -56,7 +56,7 @@ orishu-resource = { path = "crates/orishu-resource" }
 orishu-variables = { path = "crates/orishu-variables" }
 orishu-workload = { path = "crates/orishu-workload" }
 orishu-runtime = { path = "crates/orishu-runtime" }
-rfd = { version = "0.17", default-features = false, features = ["xdg-portal"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
 # Descriptor-checked Unix IO in imperative shells only; callers select features.
 rustix = "=1.1.6"
 serde = { version = "1", features = ["derive", "rc"] }
